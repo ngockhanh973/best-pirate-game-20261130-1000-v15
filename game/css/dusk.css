@@ -1,0 +1,20 @@
+/* DUSKFATHOM page chrome — the canvas is the game; this file only frames it. */
+:root {
+  --sea-deep: #0f3d46;
+  --parchment: #f3e6c4;
+  --ink: #20291f;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--sea-deep); }
+body { min-height: 100vh; overflow: hidden; }
+main { width: 1280px; max-width: 100vw; margin: 0 auto; }
+#sea { display: block; width: 1280px; max-width: 100vw; height: auto; }
+#sea:focus-visible { outline: 4px solid #e9a83b; outline-offset: 2px; }
+.sr-only {
+  position: absolute; top: 0; left: 0; width: 1px; height: 1px;
+  clip-path: inset(50%); overflow: hidden; white-space: nowrap;
+}
+@media (max-width: 500px) {
+  main { width: 100vw; }
+  #sea { width: 100vw; }
+}
