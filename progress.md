@@ -59,7 +59,10 @@ dusk family. No GLM judging, no submit — build + pre-submit + report.
 - [x] measure.py: 25/25 PASS (see v15-tools/measure.py output)
 - [x] live-play probe (D/SPACE/ENTER/1/C) + UI probe 375px + 1280px
 - [x] show-me marks at 300px (v15-tools/showme-marks/marks.json)
-- [ ] spec-compliance review (below) + pre-submit-check PASS, commit, push
+- [x] spec-compliance review (below) + pre-submit-check PASS, commit, push
+- [x] COMMITTED + PUSHED: 0104f7c (HEAD, origin/main)
+  https://github.com/ngockhanh973/best-pirate-game-20261130-1000-v15
+  Pre-submit: ALL PASS, authored 98.4% (1122/1140), unwritten 1.6% (LICENSE only)
 
 ## Spec-compliance review (subagent-driven-development step 4, vs brief)
 - FIX 1 — PROFIT gone: grep "PROFIT" = 0 hits in game/ (1 hit was a comment,
